@@ -1,2 +1,2 @@
 # Tech-Internship-Task-1
-This is the task one for my technical internship
+A simple e-commerce website featuring product listings, product details, user authentication, a shopping cart, and order management, with a database to store products, users, and orders.
